@@ -1,0 +1,15 @@
+create table if not exists digital_document_access_audit(
+audit_id bigint not null,
+document_id varchar(255) null,
+accessed_by_user_id varchar(255) null,
+access_type varchar(255) null,
+access_channel varchar(255) null,
+client_ip varchar(255) null,
+device_info varchar(255) null,
+access_result varchar(255) null,
+failure_reason varchar(255) null,
+accessed_timestamp varchar(255) null,
+access_code varchar(255) null,
+audit_status varchar(255) null,
+team_email varchar(255) null,
+constraint digital_document_access_audit_pk primary key(audit_id));

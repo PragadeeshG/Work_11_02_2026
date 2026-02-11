@@ -1,0 +1,16 @@
+create table if not exists digital_document_retention_policy(
+policy_id bigint not null,
+policy_name varchar(255) null,
+business_domain varchar(255) null,
+document_category varchar(255) null,
+retention_period_months bigint null,
+retention_start_event varchar(255) null,
+legal_hold_applicable varchar(255) null,
+disposal_action varchar(255) null,
+approval_authority varchar(255) null,
+policy_version varchar(255) null,
+effective_from_date varchar(255) null,
+effective_to_date varchar(255) null,
+plan_structure varchar(255) null,
+status varchar(255) null,
+constraint digital_document_retention_policy_pk primary key(policy_id));
